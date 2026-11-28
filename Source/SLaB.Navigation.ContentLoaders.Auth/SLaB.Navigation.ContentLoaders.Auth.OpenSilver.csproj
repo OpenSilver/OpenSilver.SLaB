@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>SLaB.Navigation.ContentLoaders.Auth</RootNamespace>
     <AssemblyName>SLaB.Navigation.ContentLoaders.Auth</AssemblyName>
     <EnableDefaultItems>false</EnableDefaultItems>

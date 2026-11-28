@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>SLaB.Controls.Remote</RootNamespace>
     <AssemblyName>SLaB.Controls.Remote</AssemblyName>
     <EnableDefaultItems>false</EnableDefaultItems>
